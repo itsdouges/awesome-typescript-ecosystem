@@ -94,3 +94,4 @@ Read [how to write your own langauge service plugin here](https://github.com/Mic
 - [ts-query](https://github.com/phenomnomnominal/tsquery) - TypeScript AST query library
 - [fallow](https://github.com/fallow-rs/fallow) - Finds dead code, duplication, circular dependencies, and complexity hotspots in TypeScript codebases
 - [jsontosdk](https://github.com/SolvoHQ/jsontosdk) - Paste a JSON sample and generate typed TypeScript interfaces, a Zod schema, and a fetch helper
+- [typescript-ignore-blocks](https://github.com/modjolt/typescript-ignore-blocks) - 🔧 TypeScript 7.0.2 and 6.0.3 with `@ts-ignore-start` / `@ts-ignore-end` for a whole block, and `@ts-ignore TS2345` for one error code
