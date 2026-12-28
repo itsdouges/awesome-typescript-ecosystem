@@ -86,6 +86,7 @@ Read [how to write your own langauge service plugin here](https://github.com/Mic
 
 ## Tools
 
+- [BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with generated TypeScript bindings, ABI compatibility checks, and CI release validation (MIT).
 - [ttypescript](https://github.com/cevek/ttypescript) - Over TypeScript tool to use custom transformers in the tsconfig.json
 - [ts-morph](https://github.com/dsherret/ts-morph) -  TypeScript Compiler API wrapper for static analysis and programmatic code changes
 - [ts-creator](https://github.com/HearTao/ts-creator) - A code generator to generate TypeScript code generator from TypeScript code
